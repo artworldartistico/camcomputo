@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cam Cómputo - Hardware y Software en Villavicencio Meta</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p>Para más información contáctenos a camcomputo@gmail.com</p>
+            <div class="social-links">
+                <a href="https://web.facebook.com/camcomputo" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.linkedin.com/company/cam-computo-villavicencio" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/camcomputo/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img 
+                        src="https://camcomputo.co/wp-content/uploads/2022/10/cropped-cropped-1-300x104.png" 
+                        alt="Cam Cómputo"
+                        class="logo-img"
+                    >
+                </a>
+            </div>            
+            <nav>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#productos">Productos y servicios</a></li>
+                    <li><a href="#quienes-somos">Quiénes somos</a></li>
+                    <li><a href="#tienda">Tienda</a></li>
+                    <li><a href="#soporte">Soporte técnico</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>                
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slide slide-hardware active">
+                <div class="slide-content">
+                    <h2>Hardware</h2>
+                    <a href="productos-hardware.html" class="btn">VER MÁS</a>
+                </div>
+            </div>
+            <div class="slide slide-software">
+                <div class="slide-content">
+                    <h2>Software</h2>
+                    <a href="software.html" class="btn">VER MÁS</a>
+                </div>
+            </div>
+            <div class="slide slide-seguridad">
+                <div class="slide-content">
+                    <h2>Seguridad Electrónica</h2>
+                    <a href="seguridad-electronica.html" class="btn">VER MÁS</a>
+                </div>
+            </div>
+            <div class="slide slide-soporte">
+                <div class="slide-content">
+                    <h2>Soporte</h2>
+                    <a href="#soporte" class="btn">VER MÁS</a>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- Services Categories -->
+    <section id="productos" class="services-categories">
+        <div class="container">
+            <div class="category-grid">
+                <a href="hogar-y-consumo-personal.html">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Hogar y uso personal</h3>
+                        <p>Productos, servicios y soluciones pensados para usuarios finales, consumo personal y hogar.</p>
+                    </div>
+                </a>
+                <a href="emprendimientos-y-empresas.html">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Pequeñas y medianas empresas</h3>
+                        <p>Ofrecemos soluciones tecnológicas desde el momento de realizar su pedido hasta mejorar la productividad de su negocio.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="tienda" class="products-section">
+        <div class="container">
+            <h2>NUESTROS PRODUCTOS</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Cámara de Seguridad WiFi Full HD Robótica 360°</h3>
+                    <p class="category">Cámaras</p>
+                    <p class="price">$ 86.400</p>
+                    <button class="btn-cart">Agregar al carrito</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-drone"></i>
+                    </div>
+                    <h3>Drone Plegable Cámara WiFi HD 2.4G Vanguard Aircraft S173WF</h3>
+                    <p class="category">Cámaras</p>
+                    <p class="price">$ 212.800</p>
+                    <button class="btn-cart">Agregar al carrito</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Computador portatil Lenovo B40</h3>
+                    <p class="category">Dispositivos</p>
+                    <button class="btn-info">Más información</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-mouse"></i>
+                    </div>
+                    <h3>Mouse NX-8006S Inalámbrico Genius</h3>
+                    <p class="category">Equipos de cómputo</p>
+                    <button class="btn-info">Más información</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-mouse"></i>
+                    </div>
+                    <h3>Mouse NX 7010 INAL Genius</h3>
+                    <p class="category">Equipos de cómputo</p>
+                    <button class="btn-info">Más información</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-mouse"></i>
+                    </div>
+                    <h3>Mouse DX120 USB Genius</h3>
+                    <p class="category">Equipos de cómputo</p>
+                    <button class="btn-info">Más información</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Age of Empires II</h3>
+                    <p class="category">Games</p>
+                    <button class="btn-info">Más información</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-keyboard"></i>
+                    </div>
+                    <h3>Combo SLIM MK470 INAL Logitech</h3>
+                    <p class="category">Equipos de cómputo</p>
+                    <button class="btn-info">Más información</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>¿Necesitas implementar equipos hardware y software en tu negocio? ¡Contáctanos ahora!</h2>
+            <a href="#contacto" class="btn btn-white">Contactar ahora</a>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section id="quienes-somos" class="clients-section">
+        <div class="container">
+            <h2>ALGUNOS DE NUESTROS CLIENTES</h2>
+            <div class="clients-grid">
+                <div class="client-logo">
+                    <p>Autometa</p>
+                </div>
+                <div class="client-logo">
+                    <p>Los Andes</p>
+                </div>
+                <div class="client-logo">
+                    <p>Asdisan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>20+</h3>
+                    <p>Años de experiencia</p>
+                </div>
+                <div class="stat-card">
+                    <h3>500+</h3>
+                    <p>Proyectos realizados</p>
+                </div>
+                <div class="stat-card">
+                    <h3>300+</h3>
+                    <p>Clientes satisfechos</p>
+                </div>
+                <div class="stat-card">
+                    <h3>15+</h3>
+                    <p>Ciudades y municipios</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2>CONTÁCTENOS</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>CONTACTOS</h3>
+                    <p><i class="fas fa-phone"></i> +57 312 3675535 - +57 311 5718927</p>
+                    <p><i class="fas fa-envelope"></i> camcomputo@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Principal Villavicencio, Meta - Colombia</p>
+                    <p><i class="fas fa-building"></i> Sucursal Bogotá D.C.</p>
+                    
+                    <h4>Ofrecemos nuestros productos y servicios en la ciudad capital, ciudades y municipios del Meta</h4>
+                    <ul class="cities-list">
+                        <li>Bogotá D.C.</li>
+                        <li>Villavicencio</li>
+                        <li>Acacias</li>
+                        <li>Restrepo</li>
+                        <li>Granada</li>
+                        <li>Cumaral</li>
+                        <li>Puerto López</li>
+                        <li>Puerto Gaitán</li>
+                        <li>San Juan de Arama</li>
+                    </ul>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" name="name" placeholder="Nombre" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <input type="tel" name="phone" placeholder="Teléfono" required>
+                        <textarea name="message" placeholder="Mensaje" rows="5" required></textarea>
+                
+                        <button type="submit" class="btn">Enviar mensaje</button>
+                
+                        <p id="formStatus" style="margin-top:10px;"></p>
+                    </form>
+                </div>                
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="soporte" class="support-section">
+        <div class="container">
+            <h2>SOPORTE TÉCNICO</h2>
+            <p>Ofrecemos soporte técnico especializado para todos nuestros productos y servicios.</p>
+            <div class="support-grid">
+                <div class="support-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Soporte remoto</h3>
+                    <p>Atención técnica en línea para resolver tus problemas rápidamente</p>
+                </div>
+                <div class="support-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Mantenimiento</h3>
+                    <p>Servicios de mantenimiento preventivo y correctivo</p>
+                </div>
+                <div class="support-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Atención oportuna</h3>
+                    <p>Respuesta rápida a tus solicitudes de soporte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Copyright © 2026 Cam Cómputo | Derechos reservados</p>
+            <div class="footer-social">
+                <a href="https://web.facebook.com/camcomputo" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.linkedin.com/company/cam-computo-villavicencio" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/camcomputo/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
